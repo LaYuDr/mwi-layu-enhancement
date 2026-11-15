@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         强化助手
 // @namespace    https://www.milkywayidle.com/mwi-layu-enhancement
-// @version      0.3.31
+// @version      0.3.32
 // @author       柆雨
-// @description  银河奶牛强化助手：比较强化路线与预计收益，汇总材料、库存缺口和备料计划。
+// @description  银河奶牛强化助手：比较强化路线与预计收益，汇总材料需求与库存缺口，制定备料计划。
 // @name:en      Enhancement Assistant
-// @description:en Enhancement planning for routes, expected profit, materials, inventory gaps, and preparation lists.
+// @description:en Milky Way Idle Enhancement Assistant: compare enhancement routes and expected profit, summarize material needs and inventory gaps, and plan material preparation.
 // @name:zh-CN   强化助手
-// @description:zh-CN 银河奶牛强化助手：比较强化路线与预计收益，汇总材料、库存缺口和备料计划。
+// @description:zh-CN 银河奶牛强化助手：比较强化路线与预计收益，汇总材料需求与库存缺口，制定备料计划。
 // @homepageURL  https://github.com/LaYuDr/mwi-layu-enhancement
 // @supportURL   https://github.com/LaYuDr/mwi-layu-enhancement/issues
 // @updateURL    https://update.greasyfork.org/scripts/599358/%E5%BC%BA%E5%8C%96%E5%8A%A9%E6%89%8B.meta.js
