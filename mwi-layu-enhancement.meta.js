@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         强化助手
 // @namespace    https://www.milkywayidle.com/mwi-layu-enhancement
-// @version      0.3.35
+// @version      0.3.36
 // @author       柆雨
 // @description  银河奶牛强化助手：比较强化路线与预计收益，汇总材料需求与库存缺口，制定备料计划。
 // @name:en      Enhancement Assistant
